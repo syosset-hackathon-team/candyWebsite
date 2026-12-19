@@ -4,8 +4,9 @@
 
     const navItems = [
         {name: 'Home', href: '/'},
-        {name: 'Tracker', href: '/tracker'},
+        {name: 'Stats', href: '/stats'},
         {name: 'Exchange', href: '/exchange'},
+        {name: 'Battle', href: '/battle'},
     ];
 
     let {children} = $props();

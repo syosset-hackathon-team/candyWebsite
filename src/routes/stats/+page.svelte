@@ -1,5 +1,4 @@
 <script>
-
     const names = [
         "Sour Patch Kids", "Reese's Pieces", "Skittles",
         "Lollipop", "Licorice", "Feastables"
@@ -23,8 +22,9 @@
 </script>
 
 <div class="container mt-4">
+    <h4 class="fw-bold">Candy Stats Viewer</h4>
     <div class="mb-3">
-        <label for="dropdown" class="form-label fw-bold">Choose a candy:</label>
+        <label for="dropdown" class="form-label fw-bold">Choose a candy to view stats:</label>
         <select id="dropdown" class="form-select" bind:value={selected}>
             {#each names as name, i}
                 <option value={i}>{name}</option>

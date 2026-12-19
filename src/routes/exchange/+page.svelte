@@ -9,7 +9,7 @@
     let newValue = $state('');
     let addError = $state('');
 
-    let editingIndex = $state(null);
+    let editingIndex = $state();
     let editName = $state('');
     let editValue = $state('');
     let editError = $state('');
@@ -19,6 +19,9 @@
     let tradeAwayCount = $state(1);
     let tradeForCount = $state(1);
 
+    /**
+     * @param {Event} e
+     */
     function addCandy(e) {
         e.preventDefault();
         const trimmed = newName.trim();
@@ -35,6 +38,9 @@
         addError = '';
     }
 
+    /**
+     * @param {number} index
+     */
     function startEdit(index) {
         editingIndex = index;
         editName = candies[index].name;
@@ -47,6 +53,9 @@
         editError = '';
     }
 
+    /**
+     * @param {number} index
+     */
     function saveEdit(index) {
         const trimmed = editName.trim();
         const val = Number(editValue);
@@ -61,6 +70,9 @@
         editError = '';
     }
 
+    /**
+     * @param {number} index
+     */
     function removeCandy(index) {
         candies.splice(index, 1);
 
