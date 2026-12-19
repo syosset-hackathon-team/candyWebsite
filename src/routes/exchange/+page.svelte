@@ -145,7 +145,7 @@
         <tbody>
         {#if candies.length === 0}
             <tr>
-                <td colspan="3" class="text-muted">No candies added yet.</td>
+                <td colspan="3">No candies added yet.</td>
             </tr>
         {:else}
             {#each candies as candy, i}
@@ -168,7 +168,7 @@
                         <td>{candy.value}</td>
                         <td>
                             <div class="d-flex gap-1">
-                                <button type="button" class="btn btn-sm btn-outline-primary" onclick={() => startEdit(i)}>Edit</button>
+                                <button type="button" class="btn btn-sm btn-outline-secondary" onclick={() => startEdit(i)}>Edit</button>
                                 <button type="button" class="btn btn-sm btn-outline-danger" onclick={() => removeCandy(i)}>Remove</button>
                             </div>
                         </td>

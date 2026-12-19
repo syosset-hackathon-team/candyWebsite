@@ -3,7 +3,7 @@ export const immutable = [];
 export const prerendered = [];
 
 export const assets = [
-	{"path":"favicon.ico"}
+	{"path":"favicon.svg"}
 ];
 
 export const routes = [
