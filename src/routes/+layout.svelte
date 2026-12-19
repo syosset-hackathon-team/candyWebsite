@@ -1,16 +1,14 @@
 <script>
-
     import {page} from '$app/state';
     import '../style.scss';
 
     const navItems = [
         {name: 'Home', href: '/'},
         {name: 'Tracker', href: '/tracker'},
+        {name: 'Exchange', href: '/exchange'},
     ];
 
     let {children} = $props();
-
-
 </script>
 <nav class="navbar navbar-expand-lg bg-primary" data-bs-theme="dark">
     <div class="container-fluid">
