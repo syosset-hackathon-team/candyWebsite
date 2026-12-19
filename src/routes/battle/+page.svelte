@@ -4,12 +4,11 @@
         "Lollipop", "Licorice", "Feastables"
     ];
     const calories = [100, 170, 160, 35, 110, 220];
-    const hp = [110, 170, 160, 200, 120, 220];
-    const atk = [24,  21,  30,  15,  9,   50];
-
+    const hp = [110,170,160, 200, 120, 220];
+    const atk = [24, 21, 30, 15, 9, 50];
     const enemy = [2, 5, 4, 1, 4];
 
-    const maxCalories = 500;
+    const maxCalories = 800;
     const maxTeamSize = 6;
 
     let step = $state('builder');
@@ -307,7 +306,7 @@
                     </div>
                     <div class="card-body">
                         {#if p < team.length}
-                            <h5 class="card-title fw-bold">{names[team[p]]}</h5>
+                            <h5 class="card-title fw-bold"><img src="{team[p]}.png" style="width: 1.5rem; height: 1.5rem"/>&nbsp;{names[team[p]]}</h5>
                             <p class="mb-2">
                                 HP: {pHp} / {hp[team[p]]} |
                                 ATK: {atk[team[p]]}
@@ -339,7 +338,7 @@
                     </div>
                     <div class="card-body">
                         {#if e < enemy.length}
-                            <h5 class="card-title fw-bold">{names[enemy[e]]}</h5>
+                            <h5 class="card-title fw-bold"><img src="{enemy[e]}.png" style="width: 1.5rem; height: 1.5rem"/>&nbsp;{names[enemy[e]]}</h5>
                             <p class="mb-2">
                                 HP: {eHp} / {hp[enemy[e]]} |
                                 ATK: {atk[enemy[e]]}

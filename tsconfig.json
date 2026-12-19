@@ -25,14 +25,12 @@
     "noFallthroughCasesInSwitch": true
   },
   "include": [
-    "src"
-  ],
-  "extends": "$app/tsconfig",
-  "include": [
     "src",
     "test",
-    "*"
+    "*",
+    ".cloudflare/types"
   ],
+  "extends": "$app/tsconfig",
   "exclude": [
     "src/service-worker"
   ]
